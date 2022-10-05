@@ -1,1 +1,5 @@
-Welcome to the lottery wiki!
+開発方法
+
+
+Review方法
+
