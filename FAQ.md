@@ -16,3 +16,11 @@
 
 リソース→ディスクのリサイズから以下のように容量を増やす<br>
 <img width="356" alt="image" src="https://user-images.githubusercontent.com/50622120/218250250-74625dad-aa4d-40d0-963a-6b5c24cd287a.png">
+
+## mysqlに入りたい時は？
+-　[解決方法]
+
+直接DBがあるVMに入ることはできないので、lotteryのlxcから以下のコマンドを叩く
+```
+mysql -h [ホスト名] -u [username] -p 
+```
